@@ -17,11 +17,11 @@ spec:
         - name: frontend
           image: shymoondocker/travelo-frontend:v1
           ports:
-            - containerPort: 3000
+            - containerPort: 8000
           readinessProbe:
             httpGet:
               path: /
-              port: 3000
+              port: 8000
             initialDelaySeconds: 5
             periodSeconds: 10
           resources:
