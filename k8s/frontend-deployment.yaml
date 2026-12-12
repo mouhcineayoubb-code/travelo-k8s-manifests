@@ -15,7 +15,7 @@ spec:
     spec:
       containers:
         - name: frontend
-          image: shymoondocker/travelo-frontend:ef3837821b38d2f473d283b6dbd7257ef7a26201
+          image: shymoondocker/travelo-frontend:2467276ed1d0ac55fea47d288c18b33ee124086e
           ports:
             - containerPort: 3000
           readinessProbe:
