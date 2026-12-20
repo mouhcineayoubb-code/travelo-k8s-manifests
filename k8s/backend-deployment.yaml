@@ -19,7 +19,7 @@ spec:
           command: ['sh', '-c', 'until nc -z travelo-database 3306; do echo "attente de MySQL"; sleep 3; done']
       containers:
         - name: backend
-          image: shymoondocker/travelo-backend:0802dec30828afd01035adbf9457a0b0b6072f8b
+          image: shymoondocker/travelo-backend:63ef3e6a6f9b0b9285a6ddb48ee156cdb6481483
           ports:
             - containerPort: 8080
           env:
